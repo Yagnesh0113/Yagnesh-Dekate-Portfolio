@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yagnesh Dekate — Python, Django, DRF and DevOps developer portfolio">
+  <title>Yagnesh Dekate | Python & Django Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container"><a class="brand" href="#">YD<span>.</span></a><button id="menuToggle"
+        class="menu-toggle">☰</button>
+      <div id="navLinks" class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a
+          href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+      <div class="nav-actions"><button id="themeToggle" class="icon-btn" aria-label="Toggle theme">◐</button><a
+          class="btn btn-small" href="#contact">Let's talk</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Building reliable<br><span>backend experiences.</span></h1>
+        <p id="headline" class="hero-sub">Python & Django Developer | Django REST Framework | AWS & DevOps</p>
+        <p id="summary" class="muted">I build secure web applications, REST APIs and practical solutions with clean,
+          maintainable code.</p>
+        <div class="hero-actions"><a class="btn" href="#projects">Explore projects <span>↗</span></a><aclass="btn btn-outline" href="yagnesh-portfolio-backend.onrender.com/resume/" target="_blank" rel="noreferrer">Viewresume ↗</aclass=></div>
+        <!-- <div class="hero-actions"><a class="btn" href="#projects">Explore projects <span>↗</span></a><aclass="btn btn-outline" href="http://127.0.0.1:8000/resume/" target="_blank" rel="noreferrer">Viewresume ↗</aclass=></div> -->
+        <div class="hero-meta">
+          <div><strong>3+</strong><span>Years experience</span></div>
+          <div><strong>API</strong><span>Backend focused</span></div>
+          <div><strong>AWS</strong><span>Cloud & DevOps</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>developer.py</span></div>
+          <pre><span class="purple">class</span> <span class="yellow">Developer</span>:
+  role = <span class="green">"Python Engineer"</span>
+  tools = [
+    <span class="green">"Django"</span>,
+    <span class="green">"DRF"</span>,
+    <span class="green">"AWS"</span>,
+    <span class="green">"Linux"</span>
+  ]
+
+  <span class="purple">def</span> <span class="blue">build</span>(self):
+    <span class="purple">return</span> <span class="green">"Impactful software"</span></pre>
+        </div>
+        <div class="floating-tag tag-a">Django REST</div>
+        <div class="floating-tag tag-b">☁ AWS & Linux</div>
+      </div>
+    </section>
+    <section id="about" class="section container">
+      <div class="section-head">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>Engineering with<br><span>purpose and clarity.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p id="aboutText" class="about-lead">I am a Python/Django Developer with 3+ years of experience building web
+          applications and RESTful APIs.</p>
+        <div class="about-details">
+          <p>My work spans backend development, API integrations, authentication, databases and deployment. I enjoy
+            turning practical requirements into reliable software.</p>
+          <p>Alongside development, I bring application-security awareness and a growing focus on Linux, AWS and DevOps
+            practices.</p>
+          <div class="quick-links"><a id="githubLink" href="#" target="_blank">GitHub ↗</a><a id="linkedinLink" href="#"
+              target="_blank">LinkedIn ↗</a></div>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 / TOOLKIT</p>
+          <h2>Skills I work <span>with.</span></h2>
+        </div>
+        <div id="skillsGrid" class="skills-grid"></div>
+      </div>
+    </section>
+    <section id="projects" class="section container">
+      <div class="section-head row-between">
+        <div>
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2>Projects that make<br><span>ideas useful.</span></h2>
+        </div>
+        <p class="muted side-note">A selection of development work and practical builds.</p>
+      </div>
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+    <section id="experience" class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 / JOURNEY</p>
+          <h2>Experience & <span>education.</span></h2>
+        </div>
+        <div class="timeline-layout">
+          <div>
+            <h3 class="subheading">Experience</h3>
+            <div id="experienceList" class="timeline"></div>
+          </div>
+          <div>
+            <h3 class="subheading">Education</h3>
+            <div id="educationList" class="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section container">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2>Have a project<br>in <span>mind?</span></h2>
+          <p class="muted">Send a message. I’ll get back to you as soon as possible.</p><a id="emailLink"
+            class="contact-email" href="mailto:yagneshd1301@gmail.com">yagneshd1301@gmail.com ↗</a>
+        </div>
+        <form id="contactForm" class="contact-form"><label>Your name<input name="name" required maxlength="120"
+              placeholder="Your name"></label><label>Email address<input name="email" type="email" required
+              placeholder="you@example.com"></label><label>Subject<input name="subject" maxlength="180"
+              placeholder="What is this about?"></label><label>Message<textarea name="message" required rows="4"
+              placeholder="Tell me a little about your idea..."></textarea></label><button class="btn"
+            type="submit">Send message <span>↗</span></button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#">YD<span>.</span></a>
+      <p>Designed & built with care · <span id="year"></span></p><a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
