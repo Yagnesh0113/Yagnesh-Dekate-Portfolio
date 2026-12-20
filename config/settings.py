@@ -7,8 +7,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-me")
-DEBUG = os.getenv("DEBUG", "True").lower() == "true"
-ALLOWED_HOSTS = [x.strip() for x in os.getenv("ALLOWED_HOSTS", "https://yagnesh-dekate-portfolio.onrender.com/").split(",") if x.strip()]
+DEBUG = os.getenv("DEBUG", "False").lower() == "true"
+ALLOWED_HOSTS = [x.strip() for x in os.getenv("ALLOWED_HOSTS", "https://yagnesh-dekate-portfolio.onrender.com/,localhost,127.0.0.1").split(",") if x.strip()]
 # ALLOWED_HOSTS = [x.strip() for x in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost,yagnesh-portfolio-backend.onrender.com").split(",") if x.strip()]
 
 INSTALLED_APPS = [
